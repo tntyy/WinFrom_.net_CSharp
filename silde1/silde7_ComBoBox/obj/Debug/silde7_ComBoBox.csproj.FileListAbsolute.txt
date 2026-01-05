@@ -1,0 +1,10 @@
+D:\WinFrom\silde1\silde7_ComBoBox\bin\Debug\silde7_ComBoBox.exe.config
+D:\WinFrom\silde1\silde7_ComBoBox\bin\Debug\silde7_ComBoBox.exe
+D:\WinFrom\silde1\silde7_ComBoBox\bin\Debug\silde7_ComBoBox.pdb
+D:\WinFrom\silde1\silde7_ComBoBox\obj\Debug\silde7_ComBoBox.csproj.AssemblyReference.cache
+D:\WinFrom\silde1\silde7_ComBoBox\obj\Debug\silde7_ComBoBox.Form1.resources
+D:\WinFrom\silde1\silde7_ComBoBox\obj\Debug\silde7_ComBoBox.Properties.Resources.resources
+D:\WinFrom\silde1\silde7_ComBoBox\obj\Debug\silde7_ComBoBox.csproj.GenerateResource.cache
+D:\WinFrom\silde1\silde7_ComBoBox\obj\Debug\silde7_ComBoBox.csproj.CoreCompileInputs.cache
+D:\WinFrom\silde1\silde7_ComBoBox\obj\Debug\silde7_ComBoBox.exe
+D:\WinFrom\silde1\silde7_ComBoBox\obj\Debug\silde7_ComBoBox.pdb

@@ -1,0 +1,10 @@
+D:\WinFrom\silde1\slide6\bin\Debug\slide6.exe.config
+D:\WinFrom\silde1\slide6\bin\Debug\slide6.exe
+D:\WinFrom\silde1\slide6\bin\Debug\slide6.pdb
+D:\WinFrom\silde1\slide6\obj\Debug\slide6.csproj.AssemblyReference.cache
+D:\WinFrom\silde1\slide6\obj\Debug\slide6.DangNhap.resources
+D:\WinFrom\silde1\slide6\obj\Debug\slide6.Properties.Resources.resources
+D:\WinFrom\silde1\slide6\obj\Debug\slide6.csproj.GenerateResource.cache
+D:\WinFrom\silde1\slide6\obj\Debug\slide6.csproj.CoreCompileInputs.cache
+D:\WinFrom\silde1\slide6\obj\Debug\slide6.exe
+D:\WinFrom\silde1\slide6\obj\Debug\slide6.pdb

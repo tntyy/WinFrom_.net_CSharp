@@ -1,0 +1,10 @@
+D:\WinFrom\silde1\slide9\bin\Debug\slide9.exe.config
+D:\WinFrom\silde1\slide9\bin\Debug\slide9.exe
+D:\WinFrom\silde1\slide9\bin\Debug\slide9.pdb
+D:\WinFrom\silde1\slide9\obj\Debug\slide9.csproj.AssemblyReference.cache
+D:\WinFrom\silde1\slide9\obj\Debug\slide9.Form1.resources
+D:\WinFrom\silde1\slide9\obj\Debug\slide9.Properties.Resources.resources
+D:\WinFrom\silde1\slide9\obj\Debug\slide9.csproj.GenerateResource.cache
+D:\WinFrom\silde1\slide9\obj\Debug\slide9.csproj.CoreCompileInputs.cache
+D:\WinFrom\silde1\slide9\obj\Debug\slide9.exe
+D:\WinFrom\silde1\slide9\obj\Debug\slide9.pdb

@@ -1,0 +1,10 @@
+D:\WinFrom\silde1\slide5\bin\Debug\slide5.exe.config
+D:\WinFrom\silde1\slide5\bin\Debug\slide5.exe
+D:\WinFrom\silde1\slide5\bin\Debug\slide5.pdb
+D:\WinFrom\silde1\slide5\obj\Debug\slide5.csproj.AssemblyReference.cache
+D:\WinFrom\silde1\slide5\obj\Debug\slide5.Properties.Resources.resources
+D:\WinFrom\silde1\slide5\obj\Debug\slide5.csproj.GenerateResource.cache
+D:\WinFrom\silde1\slide5\obj\Debug\slide5.csproj.CoreCompileInputs.cache
+D:\WinFrom\silde1\slide5\obj\Debug\slide5.exe
+D:\WinFrom\silde1\slide5\obj\Debug\slide5.pdb
+D:\WinFrom\silde1\slide5\obj\Debug\slide5.CafeSinhVien.resources

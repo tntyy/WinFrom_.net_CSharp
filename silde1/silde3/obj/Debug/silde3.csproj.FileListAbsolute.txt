@@ -1,0 +1,10 @@
+D:\WinFrom\silde1\silde3\bin\Debug\silde3.exe.config
+D:\WinFrom\silde1\silde3\bin\Debug\silde3.exe
+D:\WinFrom\silde1\silde3\bin\Debug\silde3.pdb
+D:\WinFrom\silde1\silde3\obj\Debug\silde3.csproj.AssemblyReference.cache
+D:\WinFrom\silde1\silde3\obj\Debug\silde3.Form1.resources
+D:\WinFrom\silde1\silde3\obj\Debug\silde3.Properties.Resources.resources
+D:\WinFrom\silde1\silde3\obj\Debug\silde3.csproj.GenerateResource.cache
+D:\WinFrom\silde1\silde3\obj\Debug\silde3.csproj.CoreCompileInputs.cache
+D:\WinFrom\silde1\silde3\obj\Debug\silde3.exe
+D:\WinFrom\silde1\silde3\obj\Debug\silde3.pdb

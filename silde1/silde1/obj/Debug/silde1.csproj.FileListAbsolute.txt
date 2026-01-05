@@ -1,0 +1,10 @@
+D:\WinFrom\silde1\silde1\bin\Debug\silde1.exe.config
+D:\WinFrom\silde1\silde1\bin\Debug\silde1.exe
+D:\WinFrom\silde1\silde1\bin\Debug\silde1.pdb
+D:\WinFrom\silde1\silde1\obj\Debug\silde1.csproj.AssemblyReference.cache
+D:\WinFrom\silde1\silde1\obj\Debug\silde1.Properties.Resources.resources
+D:\WinFrom\silde1\silde1\obj\Debug\silde1.csproj.GenerateResource.cache
+D:\WinFrom\silde1\silde1\obj\Debug\silde1.csproj.CoreCompileInputs.cache
+D:\WinFrom\silde1\silde1\obj\Debug\silde1.exe
+D:\WinFrom\silde1\silde1\obj\Debug\silde1.pdb
+D:\WinFrom\silde1\silde1\obj\Debug\silde1.lblKetQua.resources
